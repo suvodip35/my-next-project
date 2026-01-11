@@ -1,8 +1,6 @@
-"use client";
-
 import "./globals.css";
-import { SessionProvider } from "next-auth/react";
 import type { ReactNode } from "react";
+import ClientProviders from "./providers";
 
 export const metadata = {
   title: "Next.js + MongoDB + NextAuth",
@@ -13,7 +11,7 @@ export default function RootLayout({ children }: { children: ReactNode }) {
   return (
     <html lang="en">
       <body>
-        <SessionProvider>{children}</SessionProvider>
+        <ClientProviders>{children}</ClientProviders>
       </body>
     </html>
   );
